@@ -1,9 +1,66 @@
+```html
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mi Proyecto Web</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color:#f4f4f4;
+            font-family:Arial, sans-serif;
+        }
+
+        header{
+            background:#0d6efd;
+            color:white;
+            padding:30px;
+            text-align:center;
+        }
+
+        section{
+            background:white;
+            padding:25px;
+            margin-top:20px;
+            border-radius:10px;
+            box-shadow:0px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        footer{
+            background:#212529;
+            color:white;
+            text-align:center;
+            padding:20px;
+            margin-top:30px;
+        }
+
+        img{
+            border-radius:10px;
+        }
+
+        iframe{
+            width:100%;
+            height:350px;
+        }
+
+        @media (max-width:768px){
+
+            header h1{
+                font-size:28px;
+            }
+
+            iframe{
+                height:220px;
+            }
+
+        }
+    </style>
+
 </head>
 
 <body>
@@ -12,99 +69,268 @@
         <h1>Sistema de Gestión de Inventario</h1>
     </header>
 
-    <nav>
-        <a href="#inicio">Inicio</a> |
-        <a href="#quienes">Quiénes Somos</a> |
-        <a href="#servicios">Servicios</a> |
-        <a href="#contacto">Contacto</a>
+    <!-- Menú -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="#">Inventario</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#inicio">Inicio</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#quienes">Quiénes Somos</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Servicios</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
     </nav>
 
     <main>
 
-        <section id="inicio">
-            <h2>Inicio</h2>
+        <!-- Inicio -->
+        <section id="inicio" class="container text-center p-5">
+
+            <h2>Bienvenido</h2>
+
             <p>
                 Bienvenido a nuestro sistema de gestión de inventario de herramientas.
                 Este proyecto fue creado para facilitar el control de préstamos,
                 devoluciones y registro de herramientas de una manera sencilla y organizada.
             </p>
-        </section>
 
-        <section id="quienes">
-            <h2>Quiénes Somos</h2>
-
-            <p>
-                Este proyecto fue creado con la idea de ayudar a controlar las herramientas
-                de una empresa o taller de una forma más organizada. Muchas veces las
-                herramientas se prestan y no se sabe quién las tiene o si ya fueron
-                devueltas, por eso este sistema busca registrar toda esa información.
-                También permite conocer el estado de las herramientas y llevar un mejor
-                control de los préstamos para evitar pérdidas. Además, el sistema ayuda a
-                que los administradores puedan revisar los registros de una manera más
-                rápida y sencilla. La idea es que sea una aplicación fácil de usar para
-                cualquier persona y que permita ahorrar tiempo al momento de buscar la
-                información. Con este proyecto se busca mejorar la organización y hacer que
-                el trabajo sea un poco más eficiente.
-            </p>
-
-            <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=700"
-                 alt="Herramientas de trabajo" width="400">
+            <a href="#contacto" class="btn btn-primary">
+                Contáctanos
+            </a>
 
         </section>
 
-        <section id="servicios">
-            <h2>Servicios o Productos</h2>
+        <!-- Quiénes Somos -->
+        <section id="quienes" class="container">
 
-            <ul>
-                <li>Registro de herramientas.</li>
-                <li>Control de préstamos.</li>
-                <li>Registro de devoluciones.</li>
-                <li>Consulta del estado de las herramientas.</li>
-                <li>Reportes para administradores.</li>
-            </ul>
+            <div class="row align-items-center">
+
+                <div class="col-md-6">
+
+                    <h2>Quiénes Somos</h2>
+
+                    <p>
+                        Este proyecto fue creado con la idea de ayudar a controlar las herramientas
+                        de una empresa o taller de una forma más organizada. Muchas veces las
+                        herramientas se prestan y no se sabe quién las tiene o si ya fueron
+                        devueltas, por eso este sistema busca registrar toda esa información.
+                        También permite conocer el estado de las herramientas y llevar un mejor
+                        control de los préstamos para evitar pérdidas. Además, el sistema ayuda a
+                        que los administradores puedan revisar los registros de una manera más
+                        rápida y sencilla. La idea es que sea una aplicación fácil de usar para
+                        cualquier persona y que permita ahorrar tiempo al momento de buscar la
+                        información. Con este proyecto se busca mejorar la organización y hacer que
+                        el trabajo sea un poco más eficiente.
+                    </p>
+
+                </div>
+
+                <div class="col-md-6 text-center">
+
+                    <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?w=700"
+                        class="img-fluid"
+                        alt="Herramientas">
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section id="contacto">
+        <!-- Servicios -->
+        <section id="servicios" class="container">
+
+            <h2 class="text-center mb-4">
+                Servicios o Productos
+            </h2>
+
+            <div class="row">
+
+                <div class="col-md-4">
+
+                    <div class="card m-3">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Registro
+                            </h5>
+
+                            <p>
+                                Registro de herramientas dentro del sistema.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card m-3">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Préstamos
+                            </h5>
+
+                            <p>
+                                Control de préstamos y devoluciones de herramientas.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card m-3">
+
+                        <div class="card-body">
+
+                            <h5 class="card-title">
+                                Reportes
+                            </h5>
+
+                            <p>
+                                Consulta del estado de herramientas y reportes.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="container">
+
             <h2>Contacto</h2>
 
-            <p>Correo: inventario@gmail.com</p>
-            <p>Teléfono: 0994576966</p>
-            <p>Dirección: Otavalo, Ecuador</p>
+            <form>
 
-            <p>
-                <a href="https://www.facebook.com/" target="_blank">Facebook</a><br>
-                <a href="https://www.instagram.com/" target="_blank">Instagram</a><br>
-                <a href="https://www.whatsapp.com/" target="_blank">WhatsApp</a>
-            </p>
+                <input
+                    type="text"
+                    class="form-control mb-3"
+                    placeholder="Nombre">
+
+                <input
+                    type="email"
+                    class="form-control mb-3"
+                    placeholder="Correo electrónico">
+
+                <input
+                    type="text"
+                    class="form-control mb-3"
+                    placeholder="Asunto">
+
+                <textarea
+                    class="form-control mb-3"
+                    rows="5"
+                    placeholder="Mensaje"></textarea>
+
+                <button class="btn btn-success">
+                    Enviar
+                </button>
+
+            </form>
+
+            <br>
+
+            <a href="mailto:inventario@gmail.com" class="btn btn-primary">
+                Correo
+            </a>
+
+            <a href="https://www.facebook.com" target="_blank" class="btn btn-primary">
+                Facebook
+            </a>
+
+            <a href="https://www.instagram.com" target="_blank" class="btn btn-danger">
+                Instagram
+            </a>
+
+            <a href="https://maps.google.com" target="_blank" class="btn btn-dark">
+                Ubicación
+            </a>
+
+            <br><br>
 
             <h3>Video relacionado</h3>
 
-            <iframe 
-            width="560" height="315" 
-            src="https://www.youtube.com/embed/tDZmfy0DSyo?si=vc2TJK4joSraEU2D&amp;start=6" 
-            title="YouTube video player" 
-            frameborder="0" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-            referrerpolicy="strict-origin-when-cross-origin" 
-            allowfullscreen>
-
+            <iframe
+                src="https://www.youtube.com/embed/6jQ7y_qQYUA"
+                title="Video"
+                frameborder="0"
+                allowfullscreen>
             </iframe>
 
         </section>
 
-        <aside>
-            <h3>Información adicional</h3>
-            <p>Horario de atención: Lunes a Viernes de 08:00 a 17:00.</p>
-            <p>Promoción: Capacitación gratuita para nuevos usuarios.</p>
+        <!-- Aside -->
+        <aside class="container">
+
+            <section>
+
+                <h3>Información adicional</h3>
+
+                <p>Horario de atención: Lunes a Viernes de 08:00 a 17:00.</p>
+
+                <p>Promoción: Capacitación gratuita para nuevos usuarios.</p>
+
+            </section>
+
         </aside>
 
     </main>
 
     <footer>
+
         <p>Desarrollado por Jordan Muenala</p>
+
         <p>Asignatura: Desarrollo Web</p>
+
         <p>Año: 2026</p>
+
     </footer>
 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
 </body>
+
 </html>
+```
